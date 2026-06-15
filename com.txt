@@ -2,3 +2,5 @@ git config --global user.name "" - создание подписи
 git config --global user.email "" - в подписи будет виден адрес эл.почты
 git init - создание репозитория
 git add "имя файла" - добавление файла в область отслеживания 
+git commit -m "first commit" - создание коммита
+git status - проверка статуса
